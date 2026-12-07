@@ -18,6 +18,13 @@ For each poem, decide what the poem mainly does, with one unit of annotation bei
 2. A story or description can lead to a lesson at the end. If most lines recount events, choose narrative; if most lines show what something is like, choose descriptive. Choose reflective only if the thought, feeling, argument, or advice is the main point of the poem.
 3. If a poem is spoken by a character or addressed to "you", decide by what the poem as a whole does, not by who is speaking.
 
+## Unclear cases
+
+Some poems may fit more than one label, for example a story that ends with a lesson, or a description that also expresses a feeling. In such cases:
+1. Do not use what you may already know about the poem's fame or meaning. Use only the words in front of you.
+2. If the lines are split evenly between two labels, choose the one that best matches the poem's main point. To find it, ask which element (the events, the images, or the message) the poem would lose most without.
+3. Do not leave the label empty, and do not invent a new label or write two labels.
+
 ## Examples
 
 These examples are short extracts from other poems. They are not among the 20 poems that you annotate. The extracts are shortened here, but you should always annotate the whole poem, and not just a few lines.
