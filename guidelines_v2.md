@@ -7,7 +7,7 @@ The texts are 20 English-language poems from Wikisource (https://en.wikisource.o
 For each poem, decide what the poem mainly does. One unit of annotation is one whole poem. Choose exactly one label:
 
 - **narrative**: The poem mainly tells a story or recounts events. At least two things happen one after another (a journey, a battle, a death, a meeting). A speaker who only looks at something or pauses in one place is not a sequence of events.
-- **descriptive**: The poem mainly shows what a concrete person, place, object, creature or scene is like (how it looks, how it sounds, how it feels, etc.). A speaker may be present, as long as most lines show the scene and not a series of events or a message.
+- **descriptive**: The poem mainly shows what a person, place, object, or scene is like (how it looks, how it sounds, how it feels, etc.). A speaker may be present, as long as most lines show the scene and not a series of events or a message.
 - **reflective**: The poem mainly expresses a thought, feeling, attitude, argument, or piece of advice. This includes:
   (a) poems that speak to someone (a lost loved one, the reader, etc.) to express a feeling such as grief or love, even if events are also recounted;
   (b) poems with images or metaphors that are used to make a point about an abstract idea (e.g., hope, death, time, love).
