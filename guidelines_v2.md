@@ -1,7 +1,7 @@
 # Annotation guidelines: main function of a poem (version 2)
 
 ## The texts
-The texts are 20 English-language poems from Wikisource (https://en.wikisource.org), a free online library of out-of-copyright texts. They come from different authors and periods, ranging from the sixteenth century to the early twentieth century, and they keep their original spelling and punctuation. Each text is one complete poem. The poem's title is not included in the text, so that you annotate only the lines of the poem itself. If a link or file name shows the title, ignore it. Some poems contain stanza numbers (e.g., "I." or "1."); these are part of the text and can be ignored.
+The texts are 20 English-language poems from Wikisource (https://en.wikisource.org), a free online library of out-of-copyright texts. They come from different authors and periods, ranging from the sixteenth century to the early twentieth century, and they keep their original spelling and punctuation. Each text is one complete poem. The poem's title is not included in the text, so that you annotate only the lines of the poem itself. Some poems contain stanza numbers (e.g., "I." or "1."); these are part of the text and can be ignored.
 
 ## The task
 For each poem, decide what the poem mainly does. One unit of annotation is one whole poem. Choose exactly one label:
