@@ -19,8 +19,6 @@ For each poem, decide what the poem mainly does. One unit of annotation is one w
 4. If a poem is spoken by a character or addressed to "you", decide by what the poem as a whole does, not by who is speaking.
 
 ## Unclear cases
-For each poem, decide what the poem mainly does, with one unit of annotation being one whole poem. Choose exactly one label:
-
 - Do not use what you may already know about the poem's fame or meaning. Use only the words in front of you.
 - Do not leave the label empty, and do not invent a new label or write two labels.
 
