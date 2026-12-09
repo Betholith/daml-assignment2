@@ -18,4 +18,4 @@ The second version of the guidelines were easier to apply, especially since a gr
 
 # f) My Classmate's Name and AI Use
 The second annotator in the pilot round was Nora.  
-I used AI, specifically Perplexity, to come up with the two invented poems that I used as examples in the second version of the guidelines. I also used it to confirm which packages I needed to include in my requirements.txt and to write the code in the "# Cleaning" cell of "scrape.ipynb" after I struggled to get the text extraction and cleaning right.
+I used AI, specifically Perplexity, to come up with the two invented poems that I used as examples in the second version of the guidelines. I also used it to confirm which packages I needed to include in "requirements.txt" and to write the code in the "# Cleaning" cell of "scrape.ipynb" after I struggled to get the text extraction and cleaning right.
