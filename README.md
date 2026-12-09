@@ -17,5 +17,5 @@ Between the two annotations, 80% of the poems had the same label, specifically 1
 The second version of the guidelines were easier to apply, especially since a great deal of the 20 new poems clearly fit one label, and the ones that did not were settled by the new tie-break rule (rule #3). To take "poem_2" as an example, about half of the lines recounted events, whereas half were metaphoric speech, so the rule that an even split is decided by the final stanza(s) gave it the label "narrative" as the poem ends with the burning babe vanishing and the narrator remembering that it is Christmas day.
 
 # f) My Classmate's Name and AI Use
-The second annotator in the pilot round was Nora.
+The second annotator in the pilot round was Nora.  
 I used AI, specifically Perplexity, to come up with the two invented poems that I used as examples in the second version of the guidelines. I also used it to confirm which packages I needed to include in my requirements.txt and to write the code in the "# Cleaning" cell of "scrape.ipynb" after I struggled to get the text extraction and cleaning right.
